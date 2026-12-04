@@ -147,3 +147,6 @@ nav{flex:1;justify-content:space-between}nav a{padding:0 6px;font-size:14.5px}
 .card:last-child:nth-child(odd){grid-column:1/-1;display:grid;grid-template-columns:40% 1fr;column-gap:14px}
 .card:last-child:nth-child(odd)>*{grid-column:2}.card:last-child:nth-child(odd)>img{grid-column:1;grid-row:1/span 4;align-self:center;margin:0}}
 @media (max-width:350px){nav a{padding:0 4px;font-size:13.5px}.discs .l{left:-22px}.discs .r{right:-22px}}
+.soon{display:flex;align-items:center;justify-content:center;min-height:46px;margin:0;padding:8px 14px;border:2px dashed var(--gold);
+border-radius:12px;color:var(--gold);font-weight:700;line-height:1.2;text-align:center}
+@media (max-width:640px){.card .soon{padding:6px 4px;font-size:15px}}

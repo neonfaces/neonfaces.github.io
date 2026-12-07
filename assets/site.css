@@ -150,3 +150,29 @@ nav{flex:1;justify-content:space-between}nav a{padding:0 6px;font-size:14.5px}
 .soon{display:flex;align-items:center;justify-content:center;min-height:46px;margin:0;padding:8px 14px;border:2px dashed var(--gold);
 border-radius:12px;color:var(--gold);font-weight:700;line-height:1.2;text-align:center}
 @media (max-width:640px){.card .soon{padding:6px 4px;font-size:15px}}
+.spot{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:0 0 8px;padding:18px;background:var(--card);
+border:2px solid var(--gold);border-radius:20px}
+.spot .card{background:var(--deep)}
+.spot .shots{width:auto;margin:0 0 12px}.spot .shots>img{margin:0}
+.spot .shots figure{right:-4px;bottom:-10px;width:38%}.spot .shots figure img{margin:0}
+.spot .btn{width:100%}
+.looklink{display:inline-block;margin:0 0 10px;font-size:14px;color:var(--cyan)}
+.intro{max-width:720px;margin:0 0 10px}
+.lookrow{padding:16px 0 8px;border-top:1px solid var(--line);scroll-margin-top:72px}
+.lookhead{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0 0 4px}
+.lookhead h3{margin:0;font:24px/1.2 var(--head)}
+.lookhead .price{position:static}
+.lookhead .btn,.lookhead .soon{margin-left:auto;min-height:40px;padding:6px 14px}
+.lk{margin:10px 0 6px;font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+.strip{display:flex;gap:12px;overflow-x:auto;margin:0;padding:0 0 10px;list-style:none;scroll-snap-type:x proximity}
+.strip li{flex:0 0 104px;scroll-snap-align:start;text-align:center;font-size:12.5px;line-height:1.25;color:var(--muted)}
+.strip img{display:block;width:104px;height:104px;border-radius:50%;margin:0 0 6px;background:#000}
+.strip.sq img{border-radius:14px}
+@media (max-width:1079px){.spot{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.spot{gap:10px;padding:10px}.spot .shots figure{width:40%}.looklink{font-size:13.5px}
+.lookhead h3{font-size:21px}.lookhead .btn,.lookhead .soon{margin-left:0;width:100%}
+.strip li{flex-basis:84px;font-size:12px}.strip img{width:84px;height:84px}}
+.lgs{display:flex;flex-wrap:wrap;gap:0 32px}
+.lg{min-width:0;max-width:100%}
+.spot figcaption{white-space:nowrap}
+@media (max-width:640px){.spot figcaption{font-size:10.5px;padding:0 5px;top:-9px}}
